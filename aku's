@@ -1,0 +1,5 @@
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+player.CameraMaxZoomDistance = 1000
+player.CameraMinZoomDistance = 0.5
